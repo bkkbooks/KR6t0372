@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0372/v1
+canonical_location: https://kanripo.org/bkk/KR6t0372/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0372_001.yaml, hash: 'sha256:93fe3117e914c13e38c099df5eadbf1026072e4d9ca6098d3396da4f72759d8a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0372_001.markers.yaml, hash: 'sha256:59a729446b9bacfa6972999b0ddb8c8362832ec48146b0243f623944f5e33430'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2604
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0372_T_001-0728a16.h.1
+    span:
+    - body
+    - 0
+    - 2604
+  label: 歎異抄
+  type: section
+  level: 2
+metadata:
+  title: 歎異抄
+  identifiers:
+    krp: KR6t0372
+    canon: T
+    vol: '83'
+    'no': '2661'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0372.xml
+  edition:
+    short: bkk
+hash: sha256:8bfba95696857bc852558b3a4b919c100fb4b3e8a228ea5b9b3b2c007d52ccc9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
